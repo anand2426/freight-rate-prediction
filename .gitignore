@@ -1,0 +1,4 @@
+data/*
+!data/december_chart_inputs.csv
+__pycache__/
+.venv/

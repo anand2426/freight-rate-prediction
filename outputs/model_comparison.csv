@@ -1,0 +1,6 @@
+model,MAE,MAPE %,MedAPE %,MAPE % without corrupted labels
+median baseline,150.54,6.6,3.89,4.33
+boosting + quote_signal,130.94,5.78,2.52,3.5
+boosting,98.33,4.27,1.68,1.95
+"ridge, no calendar or market",123.88,5.2,2.69,2.91
+final: ridge + calendar + market,92.33,3.99,1.42,1.65

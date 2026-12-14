@@ -1,0 +1,21 @@
+test window,rows,MAE,MAPE %,MedAPE %,MAPE % without corrupted labels,model
+2025-05 to 2025-06,9696,201.96,8.26,5.96,6.15,median baseline
+2025-07 to 2025-08,9671,135.6,6.06,3.3,3.82,median baseline
+2025-08 to 2025-09,9429,129.52,5.9,3.12,3.68,median baseline
+2025-09 to 2025-10,9523,135.07,6.18,3.18,3.67,median baseline
+2025-05 to 2025-06,9696,138.62,5.83,2.42,3.59,boosting + quote_signal
+2025-07 to 2025-08,9671,134.14,6.19,2.61,3.99,boosting + quote_signal
+2025-08 to 2025-09,9429,143.61,6.5,3.1,4.32,boosting + quote_signal
+2025-09 to 2025-10,9523,107.37,4.62,1.94,2.13,boosting + quote_signal
+2025-05 to 2025-06,9696,105.46,4.4,1.86,2.15,boosting
+2025-07 to 2025-08,9671,101.15,4.44,1.86,2.13,boosting
+2025-08 to 2025-09,9429,86.2,3.82,1.33,1.58,boosting
+2025-09 to 2025-10,9523,100.53,4.42,1.68,1.92,boosting
+2025-05 to 2025-06,9696,194.17,7.79,5.6,5.67,"ridge, no calendar or market"
+2025-07 to 2025-08,9671,106.11,4.49,1.95,2.23,"ridge, no calendar or market"
+2025-08 to 2025-09,9429,94.84,4.12,1.6,1.86,"ridge, no calendar or market"
+2025-09 to 2025-10,9523,100.4,4.39,1.61,1.88,"ridge, no calendar or market"
+2025-05 to 2025-06,9696,91.72,3.82,1.32,1.54,final: ridge + calendar + market
+2025-07 to 2025-08,9671,94.54,4.11,1.57,1.8,final: ridge + calendar + market
+2025-08 to 2025-09,9429,88.81,3.88,1.38,1.62,final: ridge + calendar + market
+2025-09 to 2025-10,9523,94.27,4.17,1.42,1.64,final: ridge + calendar + market
